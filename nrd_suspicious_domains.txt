@@ -1375,3 +1375,5 @@ flux-ledger.com
 fx-binance.com
 x-coinbase.com
 yingshigc-apple.com.cn
+linkedin-jobs.net
+wise-span.app
