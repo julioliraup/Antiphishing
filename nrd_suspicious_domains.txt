@@ -1387,3 +1387,14 @@ routeroute-whatsapp.com
 save-google.com
 seguranca-binance.com
 stripe-app.com
+account-secure-google.com
+anchorstripe-checkout.com
+buyopenai-stripe.com
+contact-coinbase.com
+doweb-whatsapp.com
+growise-inc.com
+guidance-coinbase.com
+metamask-home.com
+ny-dropbox.com
+protection-account-microsoft.com
+yingshidaq-apple.com.cn
