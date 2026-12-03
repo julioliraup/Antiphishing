@@ -1418,3 +1418,7 @@ wafusion-whatsapp.com
 whatsapp-gateway.com
 whatsapp-path.com
 whweb-whatsapp.com
+ledger-uphold.com
+paf-pavlova-google.ru
+simplywise-hr.com
+xierong-metal.com
