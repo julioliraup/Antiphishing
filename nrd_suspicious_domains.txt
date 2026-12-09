@@ -1454,3 +1454,9 @@ jec-whatsapp.com
 notify-google.com
 pine-and-apple.com
 reference-google.com
+activity-coinbase.com
+coinbase-web.com
+legal-amazonmusic.com
+ms-metal.ru
+not-salesforce.com
+privacycentre-wise.com
