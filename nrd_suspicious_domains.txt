@@ -1460,3 +1460,9 @@ legal-amazonmusic.com
 ms-metal.ru
 not-salesforce.com
 privacycentre-wise.com
+app-meta.com
+chat-whatsapp-chat.com
+good-whatsapp.com
+go-whatsapp-go.com
+us-whatsapp-us.com
+vaults-binance.com
