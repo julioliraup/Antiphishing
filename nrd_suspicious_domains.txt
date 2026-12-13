@@ -1488,3 +1488,10 @@ web-fork-whatsapp.com
 web-host-whatsapp.com
 wise-ledger.com
 world-whatsapp-web.com
+baozimh-apple.com.cn
+huangguoduanju-google.com
+imagin-metal.com
+pin-gateway-apple.com
+replymail-coinbase.com
+tellurium-metal.com
+wap1--whatsapp.com
