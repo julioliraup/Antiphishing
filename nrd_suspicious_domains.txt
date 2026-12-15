@@ -1495,3 +1495,12 @@ pin-gateway-apple.com
 replymail-coinbase.com
 tellurium-metal.com
 wap1--whatsapp.com
+dialwise-care.com
+hk-whatsapp-phone.com
+pcwebpc-whatsapp.com
+t229849-coinbase.com
+transfers-trustwallet.com
+web-quantum-ledger.com
+whatsapp-mini.com
+whatsapp-smart.com
+wsh-whatsapp.com
