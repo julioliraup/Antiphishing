@@ -1,6 +1,6 @@
 # Suricata Antiphishing rules
 # Created by github.com/julioliraup/Antiphishing
-# Last updated: 2026-12-19 04:33:26 GMT+0000
+# Last updated: 2026-12-19 11:42:25 GMT+0000
 # SID range: 6000000-6100000
 #
 alert dns $HOME_NET any -> any any (msg:"AT DNS query to suspicious domain - Phishing"; dns.query; dataset:isset,phishing_domains,type string,load datasets/phishing.lst; reference:url,github.com/julioliraup/Antiphishing; reference:url,julioliraup.github.io/AT/signature.html?sid=6000000; classtype:social-engineering; sid:6000000; rev:1; metadata: signature_severity Major, created_et 2025_02_19;)
@@ -53725,3 +53725,4 @@ alert http $HOME_NET any -> any any (msg:"AT related malicious URL (zdg74.blogsp
 alert http $HOME_NET any -> any any (msg:"AT related malicious URL (balashiha-potolok.ru/language/overrdes/oss/goo88dbUfrrgle0e033c474561rjskh.htm)"; flow:established,to_server; http.uri; content:"/language/overrdes/oss/goo88dbUfrrgle0e033c474561rjskh.htm"; startswith; fast_pattern; http.host; content:"balashiha-potolok.ru"; endswith; reference:url,openphish.com; reference:url,julioliraup.github.io/AT/signature.html?sid=6053716; classtype:social-engineering; sid:6053716; rev:1; metadata: signature_severity Major, created_et 2026_12_19;)
 alert http $HOME_NET any -> any any (msg:"AT related malicious URL (help-ledger-com-startt.weebly.com/)"; flow:established,to_server; http.uri; content:"/"; startswith; fast_pattern; http.host; content:"help-ledger-com-startt.weebly.com"; endswith; reference:url,openphish.com; reference:url,julioliraup.github.io/AT/signature.html?sid=6053717; classtype:social-engineering; sid:6053717; rev:1; metadata: signature_severity Major, created_et 2026_12_19;)
 alert http $HOME_NET any -> any any (msg:"AT related malicious URL (davkumo-zelravi-cu19.pages.dev/)"; flow:established,to_server; http.uri; content:"/"; startswith; fast_pattern; http.host; content:"davkumo-zelravi-cu19.pages.dev"; endswith; reference:url,openphish.com; reference:url,julioliraup.github.io/AT/signature.html?sid=6053718; classtype:social-engineering; sid:6053718; rev:1; metadata: signature_severity Major, created_et 2026_12_19;)
+alert http $HOME_NET any -> any any (msg:"AT related malicious URL (superaredu.com/)"; flow:established,to_server; http.uri; content:"/"; startswith; fast_pattern; http.host; content:"superaredu.com"; endswith; reference:url,phishstats.info; reference:url,julioliraup.github.io/AT/signature.html?sid=6053719; classtype:social-engineering; sid:6053719; rev:1; metadata: signature_severity Major, created_et 2026_12_19;)
