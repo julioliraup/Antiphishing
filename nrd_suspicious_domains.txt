@@ -1539,3 +1539,6 @@ netflix-ip.com
 partner-tiktok.com
 privatebank-barclays.com
 revolut-verification.com
+direct-appweb-whatsapp.com
+op-en-whatsapp.com
+patch-ledger.com
