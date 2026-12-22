@@ -1542,3 +1542,7 @@ revolut-verification.com
 direct-appweb-whatsapp.com
 op-en-whatsapp.com
 patch-ledger.com
+mailing-apple.com
+now--whatsapp.com
+trustwallet-de.com
+wps-apple.com.cn
