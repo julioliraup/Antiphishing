@@ -1564,3 +1564,7 @@ support-pin-apple.com
 ucweb-whatsapp.com
 webvox-whatsapp.com
 whatsapp-chat-whatsapp.com
+apple-market.com
+audits-ledger.com
+bit-binance.com
+send-wab-whatsapp.com
