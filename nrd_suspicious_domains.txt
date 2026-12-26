@@ -1575,3 +1575,9 @@ icloud-apple.com
 iev-linkedin.com
 smi-ivl-paypal.com
 vulnerability-ledger.com
+5539203-ledger.com
+bento-ledger.com
+calculator-metal.ru
+desk-wa-whatsapp.com
+ledger-web.app
+site-apple.com

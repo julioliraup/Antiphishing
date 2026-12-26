@@ -1,6 +1,6 @@
 # Suricata Antiphishing rules
 # Created by github.com/julioliraup/Antiphishing
-# Last updated: 2026-12-26 17:31:52 GMT+0000
+# Last updated: 2026-12-26 21:34:24 GMT+0000
 # SID range: 6000000-6100000
 #
 alert dns $HOME_NET any -> any any (msg:"AT DNS query to suspicious domain - Phishing"; dns.query; dataset:isset,phishing_domains,type string,load phishing.lst; reference:url,github.com/julioliraup/Antiphishing; reference:url,julioliraup.github.io/AT/signature.html?sid=6000000; classtype:social-engineering; sid:6000000; rev:1; metadata: signature_severity Major, created_et 2025_02_19;)
@@ -56535,3 +56535,4 @@ alert http $HOME_NET any -> any any (msg:"AT related malicious URL (davluko-zerm
 alert http $HOME_NET any -> any any (msg:"AT related malicious URL (fppkfjo.pages.dev/)"; flow:established,to_server; http.uri; content:"/"; startswith; fast_pattern; http.host; content:"fppkfjo.pages.dev"; endswith; reference:url,openphish.com; reference:url,julioliraup.github.io/AT/signature.html?sid=6056526; classtype:social-engineering; sid:6056526; rev:1; metadata: signature_severity Major, created_et 2026_12_26;)
 alert http $HOME_NET any -> any any (msg:"AT related malicious URL (huohukiss.pages.dev/)"; flow:established,to_server; http.uri; content:"/"; startswith; fast_pattern; http.host; content:"huohukiss.pages.dev"; endswith; reference:url,openphish.com; reference:url,julioliraup.github.io/AT/signature.html?sid=6056527; classtype:social-engineering; sid:6056527; rev:1; metadata: signature_severity Major, created_et 2026_12_26;)
 alert http $HOME_NET any -> any any (msg:"AT related malicious URL (172-105-3-204.ip.linodeusercontent.com/)"; flow:established,to_server; http.uri; content:"/"; startswith; fast_pattern; http.host; content:"172-105-3-204.ip.linodeusercontent.com"; endswith; reference:url,openphish.com; reference:url,julioliraup.github.io/AT/signature.html?sid=6056528; classtype:social-engineering; sid:6056528; rev:1; metadata: signature_severity Major, created_et 2026_12_26;)
+alert http $HOME_NET any -> any any (msg:"AT related malicious URL (wvvw-cliente.asesoriaenlinea-web.click/informe/web-credito/beneficio/)"; flow:established,to_server; http.uri; content:"/informe/web-credito/beneficio/"; startswith; fast_pattern; http.host; content:"wvvw-cliente.asesoriaenlinea-web.click"; endswith; reference:url,phishstats.info; reference:url,julioliraup.github.io/AT/signature.html?sid=6056529; classtype:social-engineering; sid:6056529; rev:1; metadata: signature_severity Major, created_et 2026_12_26;)
