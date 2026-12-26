@@ -1568,3 +1568,10 @@ apple-market.com
 audits-ledger.com
 bit-binance.com
 send-wab-whatsapp.com
+deblocage-apple.com
+deny-binance.com
+disable-appleid.com
+icloud-apple.com
+iev-linkedin.com
+smi-ivl-paypal.com
+vulnerability-ledger.com
