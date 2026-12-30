@@ -1641,3 +1641,8 @@ instagram-page.com
 jinshan-metal.com
 share-facebook.com
 wa-whatsapp.org
+app-keys-ledger.com
+authenticator-google.com
+coinbase-io.com
+iconic-metal.com
+telegram-st.com
