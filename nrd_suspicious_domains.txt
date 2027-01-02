@@ -1663,3 +1663,6 @@ desktop-wa-whatsapp.com
 hk-wa-whatsapp.com
 onboarding-meta.com
 registration-whatsapp.com
+256661-ledger.com
+appleid-verification.com
+facebook-real.com
